@@ -1,0 +1,39 @@
+    @import "tailwindcss";
+    @config "./tailwind.config.js";
+
+.card1 {
+    @apply bg-neutral-100 m-4 border-2 border-neutral-400 rounded-md;
+}
+.card1 img {
+    @apply w-full h-60 object-cover;
+}
+.card1 h2 {
+    @apply text-2xl text-neutral-600 mx-2 mt-6 text-center mb-1;
+}
+.mypower {
+    @apply text-neutral-500 text-xs mx-2 mb-6 text-center
+}
+.card1 p {
+    @apply text-neutral-800 mx-2 my-3 text-sm;
+}
+.myage {
+    @apply text-orange-300 mx-2 my-3 text-sm;
+}
+.mylinks {
+    @apply flex gap-4 mx-1 mt-6 mb-2;
+}
+.mylinks a {
+    @apply flex-1 bg-neutral-800 py-2 px-2 text-neutral-100 text-center;
+}
+.mylinks a.fa {
+    @apply rounded-full bg-orange-500;
+}
+.mylinks a.fa.hover {
+    @apply bg-orange-300 translate-y-px;
+}
+.mylinks a.wp {
+    @apply rounded-full bg-orange-500;
+}
+.mylinks a.wp.hover {
+    @apply bg-orange-300 translate-y-px;
+}
